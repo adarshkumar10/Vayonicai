@@ -1,0 +1,14 @@
+{
+  "name": "vayonic-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vite src --host 0.0.0.0",
+    "build": "vite build src --outDir ../dist --emptyOutDir",
+    "preview": "vite preview src --outDir ../dist --host 0.0.0.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
